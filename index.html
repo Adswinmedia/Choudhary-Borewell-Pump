@@ -1,0 +1,1332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Choudhary Borewell & Pump - Reliable Borewell Services in Indore</title>
+    
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="your-verification-code-here">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional borewell drilling, pump installation & repair services in Indore. 24/7 emergency service, 2-year warranty, 100% water guarantee. Call +91 9111629762">
+    <meta name="keywords" content="borewell drilling Indore, pump installation, water pump repair, borewell services, submersible pump, water well drilling, Madhya Pradesh">
+    <meta name="author" content="Choudhary Borewell & Pump">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Choudhary Borewell & Pump - #1 Borewell Services in Indore">
+    <meta property="og:description" content="Expert borewell drilling & pump services with 100% water guarantee. 10+ years experience, 24/7 emergency service. Call +91 9111629762">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourwebsite.com">
+    <meta property="og:image" content="https://yourwebsite.com/og-image.jpg">
+    <meta property="og:locale" content="en_IN">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Choudhary Borewell & Pump - Reliable Borewell Services">
+    <meta name="twitter:description" content="Professional borewell drilling & pump services in Indore. 100% water guarantee, 2-year warranty. Call +91 9111629762">
+    <meta name="twitter:image" content="https://yourwebsite.com/twitter-image.jpg">
+    
+    <!-- Local Business Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Choudhary Borewell & Pump",
+      "description": "Professional borewell drilling, pump installation and repair services in Indore",
+      "url": "https://yourwebsite.com",
+      "telephone": "+91-9111629762",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Near Khushboo Medicose, Manglaya Sadak",
+        "addressLocality": "Indore",
+        "addressRegion": "Madhya Pradesh",
+        "postalCode": "453771",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": "22.7196",
+        "longitude": "75.8577"
+      },
+      "openingHours": [
+        "Mo-Sa 08:00-20:00"
+      ],
+      "serviceArea": {
+        "@type": "GeoCircle",
+        "geoMidpoint": {
+          "@type": "GeoCoordinates",
+          "latitude": "22.7196",
+          "longitude": "75.8577"
+        },
+        "geoRadius": "50000"
+      },
+      "priceRange": "₹₹",
+      "image": "https://yourwebsite.com/logo.jpg",
+      "sameAs": [
+        "https://wa.me/919111629762"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Borewell Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Borewell Drilling",
+              "description": "Professional borewell drilling with water guarantee"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Pump Installation",
+              "description": "Complete pump installation with 2-year warranty"
+            }
+          }
+        ]
+      }
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .floating-whatsapp {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            animation: pulse 2s infinite;
+        }
+        .floating-call {
+            position: fixed;
+            bottom: 90px;
+            right: 20px;
+            z-index: 1000;
+            animation: bounce 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        .nav-link {
+            transition: color 0.3s ease;
+        }
+        .nav-link:hover {
+            color: #667eea;
+        }
+        .hero-animation {
+            animation: fadeInUp 1s ease-out;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        /* Animated Background Objects */
+        .hero-bg-objects {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 0;
+        }
+        
+        .floating-object {
+            position: absolute;
+            opacity: 0.1;
+            animation-timing-function: ease-in-out;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+        
+        .drill-icon {
+            font-size: 3rem;
+            color: #ffffff;
+            animation: floatDrill 6s infinite;
+        }
+        
+        .pump-icon {
+            font-size: 2.5rem;
+            color: #60a5fa;
+            animation: floatPump 8s infinite;
+        }
+        
+        .water-drop {
+            font-size: 2rem;
+            color: #3b82f6;
+            animation: floatDrop 4s infinite;
+        }
+        
+        .gear-icon {
+            font-size: 2.8rem;
+            color: #fbbf24;
+            animation: rotateFloat 10s infinite linear;
+        }
+        
+        .wrench-icon {
+            font-size: 2.2rem;
+            color: #10b981;
+            animation: floatWrench 7s infinite;
+        }
+        
+        @keyframes floatDrill {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+        
+        @keyframes floatPump {
+            0%, 100% { transform: translateY(0px) translateX(0px); }
+            25% { transform: translateY(-15px) translateX(10px); }
+            75% { transform: translateY(-10px) translateX(-5px); }
+        }
+        
+        @keyframes floatDrop {
+            0%, 100% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-25px) scale(1.1); }
+        }
+        
+        @keyframes rotateFloat {
+            0% { transform: rotate(0deg) translateY(0px); }
+            25% { transform: rotate(90deg) translateY(-10px); }
+            50% { transform: rotate(180deg) translateY(0px); }
+            75% { transform: rotate(270deg) translateY(-10px); }
+            100% { transform: rotate(360deg) translateY(0px); }
+        }
+        
+        @keyframes floatWrench {
+            0%, 100% { transform: translateY(0px) rotate(-5deg); }
+            33% { transform: translateY(-18px) rotate(5deg); }
+            66% { transform: translateY(-8px) rotate(-2deg); }
+        }
+        
+        /* Particle Animation */
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            animation: particleFloat 15s infinite linear;
+        }
+        
+        @keyframes particleFloat {
+            0% {
+                transform: translateY(100vh) translateX(0px);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) translateX(100px);
+                opacity: 0;
+            }
+        }
+        
+        /* Enhanced Hero Content Animation */
+        .hero-title {
+            animation: slideInFromLeft 1.2s ease-out;
+        }
+        
+        .hero-subtitle {
+            animation: slideInFromRight 1.4s ease-out;
+        }
+        
+        .hero-description {
+            animation: fadeInUp 1.6s ease-out;
+        }
+        
+        .hero-buttons {
+            animation: bounceIn 1.8s ease-out;
+        }
+        
+        .hero-stats {
+            animation: fadeInUp 2s ease-out;
+        }
+        
+        @keyframes slideInFromLeft {
+            0% {
+                opacity: 0;
+                transform: translateX(-100px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes slideInFromRight {
+            0% {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+        
+        @keyframes bounceIn {
+            0% {
+                opacity: 0;
+                transform: scale(0.3);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.05);
+            }
+            70% {
+                transform: scale(0.9);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        .popup-overlay {
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(5px);
+        }
+        .testimonial-card {
+            transition: transform 0.3s ease;
+        }
+        .testimonial-card:hover {
+            transform: scale(1.02);
+        }
+        .price-card {
+            transition: all 0.3s ease;
+        }
+        .price-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        }
+        .emergency-banner {
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            animation: emergencyPulse 3s infinite;
+        }
+        @keyframes emergencyPulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.9; }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Emergency Banner -->
+    <div class="emergency-banner text-white text-center py-2 text-sm font-medium">
+        🚨 24/7 Emergency Borewell Services Available! Call Now: +91 9111629762 🚨
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-8 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <i class="fas fa-tools text-2xl text-blue-600 mr-2"></i>
+                    <span class="font-bold text-xl text-gray-800">Choudhary Borewell</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link text-gray-700 hover:text-blue-600 font-medium">Home</a>
+                    <a href="#about" class="nav-link text-gray-700 hover:text-blue-600 font-medium">About</a>
+                    <a href="#services" class="nav-link text-gray-700 hover:text-blue-600 font-medium">Services</a>
+                    <a href="#pricing" class="nav-link text-gray-700 hover:text-blue-600 font-medium">Pricing</a>
+                    <a href="#testimonials" class="nav-link text-gray-700 hover:text-blue-600 font-medium">Reviews</a>
+                    <a href="#contact" class="nav-link text-gray-700 hover:text-blue-600 font-medium">Contact</a>
+                    <button onclick="openQuoteModal()" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg font-medium">Get Quote</button>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Home</a>
+                <a href="#about" class="block px-3 py-2 text-gray-700 hover:text-blue-600">About</a>
+                <a href="#services" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Services</a>
+                <a href="#pricing" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Pricing</a>
+                <a href="#testimonials" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Reviews</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:text-blue-600">Contact</a>
+                <button onclick="openQuoteModal()" class="block w-full text-left px-3 py-2 text-blue-600 font-medium">Get Quote</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white pt-28 pb-16 relative overflow-hidden">
+        <!-- Animated Background Objects -->
+        <div class="hero-bg-objects">
+            <!-- Floating Tools and Icons -->
+            <div class="floating-object drill-icon" style="top: 10%; left: 5%;">
+                <i class="fas fa-drill"></i>
+            </div>
+            <div class="floating-object pump-icon" style="top: 20%; right: 8%;">
+                <i class="fas fa-cog"></i>
+            </div>
+            <div class="floating-object water-drop" style="top: 60%; left: 10%;">
+                <i class="fas fa-tint"></i>
+            </div>
+            <div class="floating-object gear-icon" style="top: 15%; left: 50%;">
+                <i class="fas fa-tools"></i>
+            </div>
+            <div class="floating-object wrench-icon" style="top: 70%; right: 15%;">
+                <i class="fas fa-wrench"></i>
+            </div>
+            <div class="floating-object drill-icon" style="top: 40%; right: 25%;">
+                <i class="fas fa-hammer"></i>
+            </div>
+            <div class="floating-object water-drop" style="top: 80%; left: 30%;">
+                <i class="fas fa-droplet"></i>
+            </div>
+            <div class="floating-object pump-icon" style="top: 25%; left: 75%;">
+                <i class="fas fa-screwdriver"></i>
+            </div>
+            <div class="floating-object gear-icon" style="top: 55%; left: 60%;">
+                <i class="fas fa-bolt"></i>
+            </div>
+            <div class="floating-object wrench-icon" style="top: 35%; left: 20%;">
+                <i class="fas fa-plug"></i>
+            </div>
+            
+            <!-- Floating Particles -->
+            <div class="particle" style="left: 10%; animation-delay: 0s;"></div>
+            <div class="particle" style="left: 20%; animation-delay: 2s;"></div>
+            <div class="particle" style="left: 30%; animation-delay: 4s;"></div>
+            <div class="particle" style="left: 40%; animation-delay: 6s;"></div>
+            <div class="particle" style="left: 50%; animation-delay: 8s;"></div>
+            <div class="particle" style="left: 60%; animation-delay: 10s;"></div>
+            <div class="particle" style="left: 70%; animation-delay: 12s;"></div>
+            <div class="particle" style="left: 80%; animation-delay: 14s;"></div>
+            <div class="particle" style="left: 90%; animation-delay: 1s;"></div>
+            <div class="particle" style="left: 15%; animation-delay: 3s;"></div>
+            <div class="particle" style="left: 25%; animation-delay: 5s;"></div>
+            <div class="particle" style="left: 35%; animation-delay: 7s;"></div>
+            <div class="particle" style="left: 45%; animation-delay: 9s;"></div>
+            <div class="particle" style="left: 55%; animation-delay: 11s;"></div>
+            <div class="particle" style="left: 65%; animation-delay: 13s;"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center">
+                <div class="bg-yellow-400 text-black px-4 py-2 rounded-full inline-block mb-6 font-semibold hero-animation">
+                    ⭐ #1 Rated Borewell Service in Indore ⭐
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 hero-title">
+                    Choudhary Borewell & Pump
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-blue-100 hero-subtitle">
+                    Reliable Borewell & Pump Services in Indore
+                </p>
+                <p class="text-lg mb-10 max-w-3xl mx-auto text-blue-50 hero-description">
+                    Expert borewell drilling, pump installation, and maintenance with years of trusted experience in Indore and nearby areas.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8 hero-buttons">
+                    <a href="tel:+919111629762" class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-lg font-semibold text-lg transition duration-300 flex items-center justify-center transform hover:scale-105">
+                        <i class="fas fa-phone mr-2"></i>
+                        Call Now: +91 9111629762
+                    </a>
+                    <button onclick="openQuoteModal()" class="bg-yellow-500 hover:bg-yellow-600 text-black px-8 py-4 rounded-lg font-semibold text-lg transition duration-300 flex items-center justify-center transform hover:scale-105">
+                        <i class="fas fa-calculator mr-2"></i>
+                        Get Free Quote
+                    </button>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto text-center hero-stats">
+                    <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                        <div class="text-2xl font-bold">500+</div>
+                        <div class="text-sm">Happy Customers</div>
+                    </div>
+                    <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                        <div class="text-2xl font-bold">10+</div>
+                        <div class="text-sm">Years Experience</div>
+                    </div>
+                    <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                        <div class="text-2xl font-bold">24/7</div>
+                        <div class="text-sm">Emergency Service</div>
+                    </div>
+                    <div class="bg-white bg-opacity-20 p-4 rounded-lg">
+                        <div class="text-2xl font-bold">100%</div>
+                        <div class="text-sm">Satisfaction</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Magnet Section -->
+    <section class="py-16 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">🎁 FREE Borewell Site Survey Worth ₹2,000!</h2>
+            <p class="text-xl mb-8">Get professional water detection and site analysis at no cost. Limited time offer!</p>
+            <div class="bg-white text-gray-800 p-8 rounded-xl max-w-md mx-auto">
+                <div id="surveyForm">
+                    <h3 class="text-xl font-bold mb-4">Claim Your Free Survey</h3>
+                    <form action="https://formsubmit.co/choudharyborewel@gmail.com" method="POST" class="space-y-4" onsubmit="showThankYou(event, 'survey')">
+                        <input type="hidden" name="_subject" value="FREE Site Survey Request - Choudhary Borewell">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="offer" value="Free Site Survey Worth ₹2,000">
+                        
+                        <input type="text" name="name" placeholder="Your Full Name" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                        <input type="tel" name="phone" placeholder="Phone Number" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                        <input type="text" name="location" placeholder="Your Area/Location" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                        <button type="submit" class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                            🎯 Claim FREE Survey Now!
+                        </button>
+                    </form>
+                    <p class="text-xs text-gray-500 mt-3">*No hidden charges. Genuine offer for new customers only.</p>
+                </div>
+                <div id="surveyThankYou" class="hidden text-center">
+                    <div class="text-green-500 text-6xl mb-4">🎁</div>
+                    <h3 class="text-xl font-bold mb-4">Survey Booked!</h3>
+                    <p class="text-gray-600 mb-4">Congratulations! Your FREE site survey worth ₹2,000 has been booked successfully.</p>
+                    <div class="bg-green-50 p-4 rounded-lg mb-4">
+                        <p class="text-green-800 font-semibold">📅 What's Next?</p>
+                        <p class="text-green-700 text-sm">• Our expert will call you within 2 hours<br>• Schedule convenient survey time<br>• Get detailed water detection report</p>
+                    </div>
+                    <button onclick="resetSurveyForm()" class="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-lg">Book Another Survey</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Why Choose Choudhary Borewell?</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        Choudhary Borewell & Pump is a leading name in borewell and water pump solutions in Indore, Madhya Pradesh. With our experienced team and advanced drilling equipment, we provide fast, reliable, and cost-effective borewell services for homes, farms, factories, and commercial projects.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Licensed & Insured Professionals</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span class="text-gray-700">Modern German Technology Equipment</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span class="text-gray-700">2 Year Warranty on All Work</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-check-circle text-green-500 mr-3"></i>
+                            <span class="text-gray-700">24/7 Emergency Support</span>
+                        </div>
+                    </div>
+                    <div class="bg-blue-50 p-6 rounded-lg mt-8">
+                        <h3 class="font-semibold text-lg text-gray-800 mb-3">📍 Our Location</h3>
+                        <p class="text-gray-600">Near Khushboo Medicose, Manglaya Sadak, Indore, Madhya Pradesh 453771</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6">
+                    <div class="text-center p-6 bg-blue-50 rounded-lg">
+                        <i class="fas fa-users text-3xl text-blue-600 mb-3"></i>
+                        <h4 class="font-semibold text-gray-800">Expert Team</h4>
+                        <p class="text-sm text-gray-600">10+ Years Experience</p>
+                    </div>
+                    <div class="text-center p-6 bg-green-50 rounded-lg">
+                        <i class="fas fa-tools text-3xl text-green-600 mb-3"></i>
+                        <h4 class="font-semibold text-gray-800">Modern Equipment</h4>
+                        <p class="text-sm text-gray-600">Latest Technology</p>
+                    </div>
+                    <div class="text-center p-6 bg-purple-50 rounded-lg">
+                        <i class="fas fa-clock text-3xl text-purple-600 mb-3"></i>
+                        <h4 class="font-semibold text-gray-800">Fast Service</h4>
+                        <p class="text-sm text-gray-600">Same Day Service</p>
+                    </div>
+                    <div class="text-center p-6 bg-orange-50 rounded-lg">
+                        <i class="fas fa-shield-alt text-3xl text-orange-600 mb-3"></i>
+                        <h4 class="font-semibold text-gray-800">Guaranteed</h4>
+                        <p class="text-sm text-gray-600">2 Year Warranty</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Expert Services</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Complete borewell and pump solutions with guaranteed results
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-drill text-4xl text-blue-600 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800">Borewell Drilling</h3>
+                        <div class="text-green-600 font-semibold">Starting ₹150/ft</div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Professional drilling with 100% water guarantee. Modern rigs for residential, agricultural & industrial needs.</p>
+                    <ul class="text-sm text-gray-500 space-y-1 mb-6">
+                        <li>✓ Up to 1000ft depth</li>
+                        <li>✓ Water guarantee or money back</li>
+                        <li>✓ Same day completion</li>
+                    </ul>
+                    <button onclick="openServiceModal('Borewell Drilling')" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 px-4 rounded-lg transition duration-300">
+                        Get Quote
+                    </button>
+                </div>
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-cog text-4xl text-green-600 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800">Pump Installation</h3>
+                        <div class="text-green-600 font-semibold">Starting ₹8,000</div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Complete pump installation with 2-year warranty. All brands available with professional setup.</p>
+                    <ul class="text-sm text-gray-500 space-y-1 mb-6">
+                        <li>✓ All major brands</li>
+                        <li>✓ 2 year warranty</li>
+                        <li>✓ Free maintenance</li>
+                    </ul>
+                    <button onclick="openServiceModal('Pump Installation')" class="w-full bg-green-600 hover:bg-green-700 text-white py-2 px-4 rounded-lg transition duration-300">
+                        Get Quote
+                    </button>
+                </div>
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-wrench text-4xl text-purple-600 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800">Pump Repair</h3>
+                        <div class="text-green-600 font-semibold">Starting ₹500</div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Quick diagnosis and repair of all pump brands. Emergency service available 24/7.</p>
+                    <ul class="text-sm text-gray-500 space-y-1 mb-6">
+                        <li>✓ Same day repair</li>
+                        <li>✓ All brands serviced</li>
+                        <li>✓ 6 month warranty</li>
+                    </ul>
+                    <button onclick="openServiceModal('Pump Repair')" class="w-full bg-purple-600 hover:bg-purple-700 text-white py-2 px-4 rounded-lg transition duration-300">
+                        Get Quote
+                    </button>
+                </div>
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-tint text-4xl text-cyan-600 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800">Borewell Cleaning</h3>
+                        <div class="text-green-600 font-semibold">Starting ₹3,000</div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Professional flushing and cleaning to restore water flow and quality.</p>
+                    <ul class="text-sm text-gray-500 space-y-1 mb-6">
+                        <li>✓ High pressure cleaning</li>
+                        <li>✓ Increases water flow</li>
+                        <li>✓ Improves water quality</li>
+                    </ul>
+                    <button onclick="openServiceModal('Borewell Cleaning')" class="w-full bg-cyan-600 hover:bg-cyan-700 text-white py-2 px-4 rounded-lg transition duration-300">
+                        Get Quote
+                    </button>
+                </div>
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-search text-4xl text-orange-600 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800">Site Survey</h3>
+                        <div class="text-green-600 font-semibold">FREE*</div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Professional water detection and site analysis for optimal borewell placement.</p>
+                    <ul class="text-sm text-gray-500 space-y-1 mb-6">
+                        <li>✓ Scientific water detection</li>
+                        <li>✓ Soil analysis report</li>
+                        <li>✓ Best location guidance</li>
+                    </ul>
+                    <button onclick="openServiceModal('Site Survey')" class="w-full bg-orange-600 hover:bg-orange-700 text-white py-2 px-4 rounded-lg transition duration-300">
+                        Book Survey
+                    </button>
+                </div>
+                <div class="service-card bg-white p-8 rounded-xl shadow-lg border-2 border-yellow-400">
+                    <div class="text-center mb-6">
+                        <div class="bg-yellow-400 text-black px-2 py-1 rounded text-xs font-bold mb-2">MOST POPULAR</div>
+                        <i class="fas fa-star text-4xl text-yellow-500 mb-4"></i>
+                        <h3 class="text-xl font-bold text-gray-800">Complete Package</h3>
+                        <div class="text-green-600 font-semibold">Starting ₹25,000</div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Complete borewell drilling + pump installation package with maximum savings.</p>
+                    <ul class="text-sm text-gray-500 space-y-1 mb-6">
+                        <li>✓ Drilling + Pump + Installation</li>
+                        <li>✓ Save up to ₹5,000</li>
+                        <li>✓ 2 year complete warranty</li>
+                    </ul>
+                    <button onclick="openServiceModal('Complete Package')" class="w-full bg-yellow-500 hover:bg-yellow-600 text-black py-2 px-4 rounded-lg transition duration-300 font-semibold">
+                        Get Best Deal
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Transparent Pricing</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600">No hidden charges. What you see is what you pay!</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="price-card bg-gray-50 p-8 rounded-xl text-center">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Basic Borewell</h3>
+                    <div class="text-3xl font-bold text-blue-600 mb-2">₹150<span class="text-lg text-gray-500">/ft</span></div>
+                    <p class="text-gray-600 mb-6">Perfect for homes</p>
+                    <ul class="text-left space-y-2 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Up to 300ft depth</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>6 inch diameter</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Basic casing</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>1 year warranty</li>
+                    </ul>
+                    <button onclick="openServiceModal('Basic Borewell')" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 px-6 rounded-lg transition duration-300">
+                        Choose Plan
+                    </button>
+                </div>
+                <div class="price-card bg-blue-600 text-white p-8 rounded-xl text-center transform scale-105 shadow-2xl">
+                    <div class="bg-yellow-400 text-black px-3 py-1 rounded-full text-sm font-bold mb-4">RECOMMENDED</div>
+                    <h3 class="text-xl font-bold mb-4">Premium Borewell</h3>
+                    <div class="text-3xl font-bold mb-2">₹180<span class="text-lg text-blue-200">/ft</span></div>
+                    <p class="text-blue-100 mb-6">Best for farms & commercial</p>
+                    <ul class="text-left space-y-2 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-green-400 mr-2"></i>Up to 800ft depth</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-400 mr-2"></i>8 inch diameter</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-400 mr-2"></i>Premium casing</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-400 mr-2"></i>2 year warranty</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-400 mr-2"></i>Free site survey</li>
+                    </ul>
+                    <button onclick="openServiceModal('Premium Borewell')" class="w-full bg-yellow-500 hover:bg-yellow-600 text-black py-3 px-6 rounded-lg transition duration-300 font-semibold">
+                        Choose Plan
+                    </button>
+                </div>
+                <div class="price-card bg-gray-50 p-8 rounded-xl text-center">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Industrial Borewell</h3>
+                    <div class="text-3xl font-bold text-blue-600 mb-2">₹220<span class="text-lg text-gray-500">/ft</span></div>
+                    <p class="text-gray-600 mb-6">For heavy duty use</p>
+                    <ul class="text-left space-y-2 mb-8">
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Up to 1000ft depth</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>10 inch diameter</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>Heavy duty casing</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>3 year warranty</li>
+                        <li class="flex items-center"><i class="fas fa-check text-green-500 mr-2"></i>24/7 support</li>
+                    </ul>
+                    <button onclick="openServiceModal('Industrial Borewell')" class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 px-6 rounded-lg transition duration-300">
+                        Choose Plan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">What Our Customers Say</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-6"></div>
+                <div class="flex justify-center items-center space-x-2 mb-4">
+                    <div class="flex text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <span class="text-gray-600 font-semibold">4.9/5 from 200+ reviews</span>
+                </div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial-card bg-white p-6 rounded-xl shadow-lg">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Excellent service! Got water at 180ft depth. Very professional team and completed work in one day. Highly recommended!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            RS
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-800">Rajesh Sharma</div>
+                            <div class="text-sm text-gray-500">Vijay Nagar, Indore</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card bg-white p-6 rounded-xl shadow-lg">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Best borewell service in Indore! Fair pricing, quality work, and 2-year warranty. My pump is working perfectly for 3 years now."</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            PG
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-800">Priya Gupta</div>
+                            <div class="text-sm text-gray-500">Palasia, Indore</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card bg-white p-6 rounded-xl shadow-lg">
+                    <div class="flex text-yellow-400 mb-4">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-4">"Emergency pump repair at 11 PM! They came immediately and fixed the issue. Truly 24/7 service. Thank you Choudhary ji!"</p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold mr-4">
+                            AK
+                        </div>
+                        <div>
+                            <div class="font-semibold text-gray-800">Amit Kumar</div>
+                            <div class="text-sm text-gray-500">Bhawarkua, Indore</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <button onclick="openReviewModal()" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition duration-300">
+                    <i class="fas fa-star mr-2"></i>
+                    Leave a Review
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Frequently Asked Questions</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="space-y-6">
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <button class="faq-question w-full text-left font-semibold text-gray-800 flex justify-between items-center" onclick="toggleFAQ(this)">
+                        How deep do you drill for borewells?
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-answer hidden mt-4 text-gray-600">
+                        We can drill up to 1000ft depth depending on your requirements. Most residential borewells are between 150-400ft, while agricultural and industrial borewells may go deeper. We use scientific water detection to determine the optimal depth.
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <button class="faq-question w-full text-left font-semibold text-gray-800 flex justify-between items-center" onclick="toggleFAQ(this)">
+                        Do you guarantee water in the borewell?
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-answer hidden mt-4 text-gray-600">
+                        Yes! We provide 100% water guarantee. If we don't find water, you don't pay for the drilling. Our success rate is over 95% due to our scientific site survey and experienced team.
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <button class="faq-question w-full text-left font-semibold text-gray-800 flex justify-between items-center" onclick="toggleFAQ(this)">
+                        What is the warranty period?
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-answer hidden mt-4 text-gray-600">
+                        We provide 2 years warranty on borewell drilling and pump installation. This covers any structural issues with the borewell or pump malfunctions. Emergency support is available 24/7 during warranty period.
+                    </div>
+                </div>
+                <div class="bg-gray-50 rounded-lg p-6">
+                    <button class="faq-question w-full text-left font-semibold text-gray-800 flex justify-between items-center" onclick="toggleFAQ(this)">
+                        How long does the drilling process take?
+                        <i class="fas fa-chevron-down transition-transform"></i>
+                    </button>
+                    <div class="faq-answer hidden mt-4 text-gray-600">
+                        Most residential borewells are completed in 1 day. Deeper commercial borewells may take 2-3 days. We work efficiently to minimize disruption to your daily routine.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Get Your Free Quote Today!</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-6"></div>
+                <p class="text-lg text-gray-600">Ready to solve your water problems? Contact us now!</p>
+            </div>
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Contact Information</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-2xl text-blue-600 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Address</h4>
+                                <p class="text-gray-600">Near Khushboo Medicose, Manglaya Sadak, Indore, Madhya Pradesh 453771</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-phone text-2xl text-green-600 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Phone</h4>
+                                <a href="tel:+919111629762" class="text-blue-600 hover:underline text-lg font-semibold">+91 9111629762</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fab fa-whatsapp text-2xl text-green-600 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">WhatsApp</h4>
+                                <a href="https://wa.me/919111629762" target="_blank" class="text-blue-600 hover:underline text-lg font-semibold">+91 9111629762</a>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-clock text-2xl text-purple-600 mr-4 mt-1"></i>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Business Hours</h4>
+                                <p class="text-gray-600">Mon–Sat: 8:00 AM – 8:00 PM<br>Sunday: Closed<br><span class="text-red-600 font-semibold">24/7 Emergency Service Available</span></p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 p-6 bg-green-50 rounded-lg border-l-4 border-green-500">
+                        <h4 class="font-semibold text-green-800 mb-2">🎯 Get Instant Quote via WhatsApp!</h4>
+                        <p class="text-green-700 mb-4">Send us your location and requirements for immediate pricing</p>
+                        <a href="https://wa.me/919111629762?text=Hi! I need a quote for borewell services. My location is: [Your Area]. Please send pricing details." target="_blank" class="bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-lg font-semibold inline-flex items-center transition duration-300">
+                            <i class="fab fa-whatsapp mr-2"></i>
+                            Get Instant Quote
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">Request Free Consultation</h3>
+                    <form action="https://formsubmit.co/choudharyborewel@gmail.com" method="POST" class="space-y-6">
+                        <!-- FormSubmit Configuration -->
+                        <input type="hidden" name="_subject" value="New Consultation Request - Choudhary Borewell">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name *</label>
+                                <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="service" class="block text-sm font-medium text-gray-700 mb-2">Service Required *</label>
+                            <select id="service" name="service" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                <option value="">Select a Service</option>
+                                <option value="Borewell Drilling">Borewell Drilling</option>
+                                <option value="Pump Installation">Pump Installation</option>
+                                <option value="Pump Repair">Pump Repair & Maintenance</option>
+                                <option value="Borewell Cleaning">Borewell Cleaning</option>
+                                <option value="Site Survey">Site Survey</option>
+                                <option value="Complete Package">Complete Package</option>
+                                <option value="Emergency Service">Emergency Service</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="location" class="block text-sm font-medium text-gray-700 mb-2">Location/Area *</label>
+                            <input type="text" id="location" name="location" placeholder="e.g., Vijay Nagar, Indore" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="urgency" class="block text-sm font-medium text-gray-700 mb-2">When do you need this service?</label>
+                            <select id="urgency" name="urgency" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent">
+                                <option value="Within 24 hours">Within 24 hours (Emergency)</option>
+                                <option value="Within a week">Within a week</option>
+                                <option value="Within a month">Within a month</option>
+                                <option value="Just exploring options">Just exploring options</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Additional Details</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your specific requirements, property type, any existing issues, etc." class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-4 px-6 rounded-lg transition duration-300 flex items-center justify-center">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Get Free Consultation
+                        </button>
+                        <p class="text-xs text-gray-500 text-center">We'll respond within 30 minutes during business hours</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-tools text-2xl text-blue-400 mr-2"></i>
+                        <span class="font-bold text-xl">Choudhary Borewell</span>
+                    </div>
+                    <p class="text-gray-300 mb-4">Your trusted partner for all borewell and pump solutions in Indore and nearby areas.</p>
+                    <div class="flex space-x-4">
+                        <a href="https://wa.me/919111629762" target="_blank" class="text-green-400 hover:text-green-300 text-xl">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="tel:+919111629762" class="text-blue-400 hover:text-blue-300 text-xl">
+                            <i class="fas fa-phone"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-4">Our Services</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#services" class="hover:text-white">Borewell Drilling</a></li>
+                        <li><a href="#services" class="hover:text-white">Pump Installation</a></li>
+                        <li><a href="#services" class="hover:text-white">Pump Repair</a></li>
+                        <li><a href="#services" class="hover:text-white">Borewell Cleaning</a></li>
+                        <li><a href="#services" class="hover:text-white">Site Survey</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#about" class="hover:text-white">About Us</a></li>
+                        <li><a href="#pricing" class="hover:text-white">Pricing</a></li>
+                        <li><a href="#testimonials" class="hover:text-white">Reviews</a></li>
+                        <li><button onclick="openQuoteModal()" class="hover:text-white">Get Quote</button></li>
+                        <li><a href="tel:+919111629762" class="hover:text-white">Emergency Service</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-semibold text-lg mb-4">Contact Info</h3>
+                    <div class="space-y-2 text-gray-300">
+                        <p><i class="fas fa-map-marker-alt mr-2"></i>Near Khushboo Medicose, Manglaya Sadak, Indore</p>
+                        <p><i class="fas fa-phone mr-2"></i>+91 9111629762</p>
+                        <p><i class="fas fa-clock mr-2"></i>Mon-Sat: 8AM-8PM</p>
+                        <p class="text-red-400"><i class="fas fa-exclamation-circle mr-2"></i>24/7 Emergency Available</p>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Choudhary Borewell & Pump. All rights reserved. | Licensed & Insured</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <a href="tel:+919111629762" class="floating-call bg-blue-500 hover:bg-blue-600 text-white p-4 rounded-full shadow-lg">
+        <i class="fas fa-phone text-xl"></i>
+    </a>
+    
+    <a href="https://wa.me/919111629762?text=Hi! I'm interested in your borewell services. Please provide more information." target="_blank" class="floating-whatsapp bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- Quote Modal -->
+    <div id="quoteModal" class="fixed inset-0 popup-overlay hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-md w-full p-8 relative">
+            <button onclick="closeQuoteModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <h3 class="text-2xl font-bold text-gray-800 mb-6">Get Instant Quote</h3>
+            <form action="https://formsubmit.co/choudharyborewel@gmail.com" method="POST" class="space-y-4">
+                <input type="hidden" name="_subject" value="Instant Quote Request - Choudhary Borewell">
+                <input type="hidden" name="_captcha" value="false">
+                
+                <input type="text" name="name" placeholder="Your Name" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                <input type="tel" name="phone" placeholder="Phone Number" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                <select name="service" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                    <option value="">Select Service</option>
+                    <option value="Borewell Drilling">Borewell Drilling</option>
+                    <option value="Pump Installation">Pump Installation</option>
+                    <option value="Complete Package">Complete Package</option>
+                    <option value="Emergency Repair">Emergency Repair</option>
+                </select>
+                <input type="text" name="location" placeholder="Your Location" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                    Get My Quote Now!
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Service Modal -->
+    <div id="serviceModal" class="fixed inset-0 popup-overlay hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-md w-full p-8 relative">
+            <button onclick="closeServiceModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <h3 id="serviceModalTitle" class="text-2xl font-bold text-gray-800 mb-6">Service Request</h3>
+            <form action="https://formsubmit.co/choudharyborewel@gmail.com" method="POST" class="space-y-4">
+                <input type="hidden" name="_subject" value="Service Request - Choudhary Borewell">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" id="selectedService" name="selected_service" value="">
+                
+                <input type="text" name="name" placeholder="Your Name" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                <input type="tel" name="phone" placeholder="Phone Number" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                <input type="text" name="location" placeholder="Your Location" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                <textarea name="requirements" placeholder="Specific requirements or questions..." rows="3" class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500"></textarea>
+                <button type="submit" class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                    Request Service
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Review Modal -->
+    <div id="reviewModal" class="fixed inset-0 popup-overlay hidden z-50 flex items-center justify-center p-4">
+        <div class="bg-white rounded-xl max-w-md w-full p-8 relative">
+            <button onclick="closeReviewModal()" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
+                <i class="fas fa-times text-xl"></i>
+            </button>
+            <h3 class="text-2xl font-bold text-gray-800 mb-6">Leave a Review</h3>
+            <form action="https://formsubmit.co/choudharyborewel@gmail.com" method="POST" class="space-y-4">
+                <input type="hidden" name="_subject" value="Customer Review - Choudhary Borewell">
+                <input type="hidden" name="_captcha" value="false">
+                
+                <input type="text" name="name" placeholder="Your Name" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                <input type="text" name="location" placeholder="Your Area" class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500">
+                <div>
+                    <label class="block text-sm font-medium text-gray-700 mb-2">Rating</label>
+                    <div class="flex space-x-2">
+                        <button type="button" onclick="setRating(1)" class="rating-star text-2xl text-gray-300 hover:text-yellow-400">⭐</button>
+                        <button type="button" onclick="setRating(2)" class="rating-star text-2xl text-gray-300 hover:text-yellow-400">⭐</button>
+                        <button type="button" onclick="setRating(3)" class="rating-star text-2xl text-gray-300 hover:text-yellow-400">⭐</button>
+                        <button type="button" onclick="setRating(4)" class="rating-star text-2xl text-gray-300 hover:text-yellow-400">⭐</button>
+                        <button type="button" onclick="setRating(5)" class="rating-star text-2xl text-gray-300 hover:text-yellow-400">⭐</button>
+                    </div>
+                    <input type="hidden" id="rating" name="rating" value="5">
+                </div>
+                <textarea name="review" placeholder="Share your experience with our service..." rows="4" required class="w-full px-4 py-3 border rounded-lg focus:ring-2 focus:ring-blue-500"></textarea>
+                <button type="submit" class="w-full bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-6 rounded-lg transition duration-300">
+                    Submit Review
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Modal functions
+        function openQuoteModal() {
+            document.getElementById('quoteModal').classList.remove('hidden');
+        }
+
+        function closeQuoteModal() {
+            document.getElementById('quoteModal').classList.add('hidden');
+            // Reset to form view when closing
+            resetQuoteForm();
+        }
+
+        function openServiceModal(serviceName) {
+            document.getElementById('serviceModalTitle').textContent = serviceName + ' Request';
+            document.getElementById('selectedService').value = serviceName;
+            document.getElementById('serviceModal').classList.remove('hidden');
+            // Reset to form view when opening
+            resetServiceForm();
+        }
+
+        function closeServiceModal() {
+            document.getElementById('serviceModal').classList.add('hidden');
+            // Reset to form view when closing
+            resetServiceForm();
+        }
+
+        function openReviewModal() {
+            document.getElementById('reviewModal').classList.remove('hidden');
+            // Reset to form view when opening
+            resetReviewForm();
+        }
+
+        function closeReviewModal() {
+            document.getElementById('reviewModal').classList.add('hidden');
+            // Reset to form view when closing
+            resetReviewForm();
+        }
+
+        // Rating system
+        function setRating(rating) {
+            document.getElementById('rating').value = rating;
+            const stars = document.querySelectorAll('.rating-star');
+            stars.forEach((star, index) => {
+                if (index < rating) {
+                    star.classList.add('text-yellow-400');
+                    star.classList.remove('text-gray-300');
+                } else {
+                    star.classList.add('text-gray-300');
+                    star.classList.remove('text-yellow-400');
+                }
+            });
+        }
+
+        // FAQ toggle
+        function toggleFAQ(button) {
+            const answer = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            
+            answer.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // Thank you message functions
+        function showThankYou(event, formType) {
+            event.preventDefault();
+            
+            // Submit the form data
+            const form = event.target;
+            const formData = new FormData(form);
+            
+            // Show loading state
+            const submitBtn = form.querySelector('button[type="submit"]');
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i>Sending...';
+            submitBtn.disabled = true;
+            
+            // Submit form via fetch
+            fetch(form.action, {
+                method: 'POST',
+                body: formData
+            }).then(() => {
+                // Hide form and show thank you message
+                document.getElementById(formType + 'Form').classList.add('hidden');
+                document.getElementById(formType + 'ThankYou').classList.remove('hidden');
+            }).catch(() => {
+                // If fetch fails, still show thank you (form might still be submitted)
+                document.getElementById(formType + 'Form').classList.add('hidden');
+                document.getElementById(formType + 'ThankYou').classList.remove('hidden');
+            });
+        }
+
+        // Reset form functions
+        function resetContactForm() {
+            document.getElementById('contactForm').classList.remove('hidden');
+            document.getElementById('contactThankYou').classList.add('hidden');
+            document.getElementById('contactForm').querySelector('form').reset();
+        }
+
+        function resetSurveyForm() {
+            document.getElementById('surveyForm').classList.remove('hidden');
+            document.getElementById('surveyThankYou').classList.add('hidden');
+            document.getElementById('surveyForm').querySelector('form').reset();
+        }
+
+        function resetQuoteForm() {
+            document.getElementById('quoteForm').classList.remove('hidden');
+            document.getElementById('quoteThankYou').classList.add('hidden');
+            document.getElementById('quoteForm').querySelector('form').reset();
+        }
+
+        function resetServiceForm() {
+            document.getElementById('serviceForm').classList.remove('hidden');
+            document.getElementById('serviceThankYou').classList.add('hidden');
+            document.getElementById('serviceForm').querySelector('form').reset();
+        }
+
+        function resetReviewForm() {
+            document.getElementById('reviewForm').classList.remove('hidden');
+            document.getElementById('reviewThankYou').classList.add('hidden');
+            document.getElementById('reviewForm').querySelector('form').reset();
+        }
+
+        // Add scroll effect to navbar
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-xl');
+            } else {
+                navbar.classList.remove('shadow-xl');
+            }
+        });
+
+        // Close modals when clicking outside
+        document.addEventListener('click', (e) => {
+            if (e.target.classList.contains('popup-overlay')) {
+                closeQuoteModal();
+                closeServiceModal();
+                closeReviewModal();
+            }
+        });
+
+        // Auto-show quote modal after 30 seconds (lead generation)
+        setTimeout(() => {
+            if (!localStorage.getItem('quoteModalShown')) {
+                openQuoteModal();
+                localStorage.setItem('quoteModalShown', 'true');
+            }
+        }, 30000);
+
+        // Exit intent detection (lead generation)
+        document.addEventListener('mouseleave', (e) => {
+            if (e.clientY <= 0 && !localStorage.getItem('exitIntentShown')) {
+                openQuoteModal();
+                localStorage.setItem('exitIntentShown', 'true');
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96ded4cb65a9165e',t:'MTc1NDk4OTczOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
